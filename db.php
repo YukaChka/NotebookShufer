@@ -1,8 +1,8 @@
 <?php
 // db.php
 $dsn  = 'mysql:host=localhost;dbname=cu56646_yuka;charset=utf8mb4';
-$user = 'cu56646_yuka';   // это твой логин MySQL
-$pass = '89267526012Max'; // тот, что в панели хостинга
+$user = 'cu56646_yuka';
+$pass = '*';
 
 $options = [
     PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
